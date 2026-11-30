@@ -1,215 +1,128 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-
 <head>
+    <!-- TODO 1: أضف meta charset UTF-8 -->
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>نور الحطاب - السيرة الذاتية</title>
-
-    <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Tahoma, Arial, sans-serif;
-            background: #f3f5f9;
-            color: #333;
-            margin: 0;
-            padding: 30px 15px;
-            line-height: 1.9;
-        }
-
-        .container {
-            max-width: 850px;
-            margin: auto;
-            background: white;
-            border-radius: 18px;
-            overflow: hidden;
-            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
-        }
-
-        header {
-            background: linear-gradient(135deg, #263b55, #527b91);
-            color: white;
-            text-align: center;
-            padding: 40px 20px;
-        }
-
-        header img {
-            width: 150px;
-            height: 150px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 4px solid white;
-        }
-
-        header h1 {
-            margin-bottom: 5px;
-            font-size: 30px;
-        }
-
-        header p {
-            margin: 5px;
-            color: #e4edf3;
-        }
-
-        main {
-            padding: 25px 35px;
-        }
-
-        section {
-            margin-bottom: 25px;
-        }
-
-        h2 {
-            color: #34566e;
-            border-bottom: 2px solid #d9e4eb;
-            padding-bottom: 8px;
-        }
-
-        ul {
-            padding-right: 25px;
-        }
-
-        li {
-            margin-bottom: 8px;
-        }
-
-        a {
-            color: #345f7b;
-            text-decoration: none;
-            direction: ltr;
-            display: inline-block;
-        }
-
-        a:hover {
-            color: #b47b43;
-            text-decoration: underline;
-        }
-
-        footer {
-            background: #263b55;
-            color: white;
-            text-align: center;
-            padding: 15px;
-        }
-
-        @media (max-width: 600px) {
-            main {
-                padding: 20px;
-            }
-
-            header h1 {
-                font-size: 24px;
-            }
-        }
-    </style>
+    <!-- TODO 1: أضف عنوان الصفحة "Your Name - CV" -->
+    <title>نور الحطاب - CV</title>
 </head>
-
 <body>
 
-<div class="container">
+    <!-- ======================================= -->
+    <!-- قسم الترويسة (HEADER) -->
+    <!-- ======================================= -->
 
-    <header>
+    <!-- TODO 2: أضف اسمك كعنوان h1 -->
+    <h1>نور جابر محمد الحطاب</h1>
 
-        <img src="1995.jpg" alt="صورة نور الحطاب">
+    <!-- TODO 2: أضف مسمّاك الوظيفي / هدفك المهني كعنوان h2 -->
+    <h2>طالبة تكنولوجيا المعلومات - جامعة الأقصى (السنة الثالثة)</h2>
 
-        <h1>نور جابر محمد الحطاب</h1>
+    <!-- TODO 2: أضف نبذة قصيرة عنك في فقرة -->
+    <p>
+        طالبة جامعية في جامعة الأقصى، أدرس تكنولوجيا المعلومات والعلوم التطبيقية وأساليب تدريسها. أسعى إلى تطوير مهاراتي واكتساب الخبرات في مجال التكنولوجيا، وأهتم بالتعلم والعمل الجماعي والتواصل.
+    </p>
 
-        <p>طالبة تكنولوجيا المعلومات</p>
+    <hr>
 
-        <p>جامعة الأقصى - السنة الثالثة</p>
+    <!-- ======================================= -->
+    <!-- قسم الصورة (PHOTO) -->
+    <!-- ======================================= -->
 
-    </header>
+    <!-- TODO 3: أضف صورتك باستخدام figure و img و figcaption -->
+    <figure>
+        <img src="https://via.placeholder.com/200x200" alt="صورة نور الحطاب" width="200">
+        <figcaption>نور الحطاب</figcaption>
+    </figure>
 
-    <main>
+    <hr>
 
-        <section>
-            <h2>النبذة الشخصية</h2>
+    <!-- ======================================= -->
+    <!-- قسم المهارات (SKILLS) -->
+    <!-- ======================================= -->
 
-            <p>
-                طالبة جامعية في جامعة الأقصى،
-                أدرس تكنولوجيا المعلومات والعلوم التطبيقية
-                وأساليب تدريسها. أسعى إلى تطوير مهاراتي
-                واكتساب الخبرات في مجال التكنولوجيا،
-                وأهتم بالتعلم والعمل الجماعي والتواصل.
-            </p>
-        </section>
+    <!-- TODO 4: أضف عنوان h2 "المهارات" -->
+    <h2>المهارات</h2>
 
-        <section>
-            <h2>المعلومات التعليمية</h2>
+    <!-- TODO 4: أضف قائمة غير مرتّبة فيها 5 مهارات على الأقل -->
+    <ul>
+        <li>العمل الجماعي</li>
+        <li>التواصل الفعال</li>
+        <li>الرغبة في التعلم والتطوير</li>
+        <li>أساسيات HTML</li>
+        <li>أساسيات CSS</li>
+    </ul>
 
-            <ul>
-                <li>مدرسة ممدوح صيدم - 2021</li>
+    <hr>
 
-                <li>
-                    جامعة الأقصى - 2022
-                </li>
+    <!-- ======================================= -->
+    <!-- قسم التعليم (EDUCATION) -->
+    <!-- ======================================= -->
 
-                <li>
-                    التخصص: تكنولوجيا المعلومات والعلوم التطبيقية وأساليب تدريسها
-                </li>
+    <!-- TODO 5: أضف عنوان h2 "التعليم" -->
+    <h2>التعليم</h2>
 
-                <li>المستوى الدراسي: السنة الثالثة</li>
-            </ul>
-        </section>
+    <!-- TODO 5: أنشئ جدولًا بالهيكل التالي: -->
+    <!--   thead: السنة | الجامعة | الدرجة العلمية -->
+    <!--   tbody: صفّان على الأقل من بيانات تعليمك -->
+    <table border="1">
+        <thead>
+            <tr>
+                <th>السنة</th>
+                <th>الجامعة</th>
+                <th>الدرجة العلمية</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>2022</td>
+                <td>جامعة الأقصى</td>
+                <td>تكنولوجيا المعلومات والعلوم التطبيقية وأساليب تدريسها (السنة الثالثة)</td>
+            </tr>
+            <tr>
+                <td>2021</td>
+                <td>مدرسة ممدوح صيدم</td>
+                <td>الثانوية العامة</td>
+            </tr>
+        </tbody>
+    </table>
 
-        <section>
-            <h2>المهارات</h2>
+    <hr>
 
-            <ul>
-                <li>العمل الجماعي</li>
-                <li>التواصل الفعال</li>
-                <li>الرغبة في التعلم والتطوير</li>
-            </ul>
-        </section>
+    <!-- ======================================= -->
+    <!-- قسم الخبرات (EXPERIENCE) -->
+    <!-- ======================================= -->
 
-        <section>
-            <h2>الخبرات العملية</h2>
+    <!-- TODO 6: أضف عنوان h2 "الخبرات" -->
+    <h2>الخبرات</h2>
 
-            <p>
-                لا توجد خبرة عملية سابقة حتى الآن،
-                وأسعى إلى اكتساب الخبرة وتطوير قدراتي المهنية.
-            </p>
-        </section>
+    <!-- TODO 6: أضف قائمة مرتّبة (ol) فيها 3 خبرات على الأقل -->
+    <!-- رتّبها من الأحدث إلى الأقدم -->
+    <!-- كل عنصر يحتوي على: المسمّى الوظيفي - الشركة (السنة) -->
+    <ol>
+        <li>متدربة - مساق تصميم وإدارة مواقع الإنترنت 1 (2026)</li>
+        <li>طالبة مشاريع - جامعة الأقصى (2024)</li>
+        <li>مشاركة في أنشطة طلابية - جامعة الأقصى (2023)</li>
+    </ol>
 
-        <section>
-            <h2>التواصل</h2>
+    <hr>
 
-            <ul>
-                <li>
-                    البريد الإلكتروني:
-                    <a href="mailto:yosof.s.1996@gmail.com">
-                        yosof.s.1996@gmail.com
-                    </a>
-                </li>
+    <!-- ======================================= -->
+    <!-- قسم التواصل (CONTACT) -->
+    <!-- ======================================= -->
 
-                <li>
-                    رقم الهاتف:
-                    <a href="tel:0598625882">
-                        0598625882
-                    </a>
-                </li>
+    <!-- TODO 7: أضف عنوان h2 "التواصل" -->
+    <h2>التواصل</h2>
 
-                <li>
-                    GitHub:
-                    <a href="https://github.com/yosof123"
-                       target="_blank">
-                        حساب GitHub
-                    </a>
-                </li>
-            </ul>
-        </section>
-
-    </main>
-
-    <footer>
-        © 2026 نور الحطاب - جميع الحقوق محفوظة
-    </footer>
-
-</div>
+    <!-- TODO 7: أضف الروابط التالية: -->
+    <!--   - رابط بريد إلكتروني باستخدام mailto: -->
+    <!--   - رابط هاتف باستخدام tel: -->
+    <!--   - رابط حسابك على GitHub (يُفتح في تبويب جديد) -->
+    <ul>
+        <li>البريد الإلكتروني: <a href="mailto:yosof.s.1996@gmail.com">yosof.s.1996@gmail.com</a></li>
+        <li>رقم الهاتف: <a href="tel:0598625882">0598625882</a></li>
+        <li>GitHub: <a href="https://github.com/yosof123" target="_blank">حساب GitHub</a></li>
+    </ul>
 
 </body>
-  </html>
+</html>
